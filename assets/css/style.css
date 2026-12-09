@@ -1290,3 +1290,56 @@ form .button-area {
 .work .desc p {
   text-transform: none;
 }
+
+/* ===== centred hero (no photo) ===== */
+.home {
+  justify-content: center;
+  text-align: center;
+}
+.home .content {
+  flex: 0 1 90rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.home .content h2,
+.home .content h2 span {
+  font-size: clamp(4rem, 7vw, 6.5rem);
+  line-height: 1.2;
+}
+.home .content p.hero-role {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  color: #002057;
+  padding: 1.5rem 0 0.5rem;
+  text-transform: none;
+}
+.home .content p.hero-role span {
+  color: #2506ad;
+  font-size: inherit;
+}
+.home .content p.hero-tagline {
+  font-size: clamp(1.6rem, 2vw, 2rem);
+  font-weight: 500;
+  color: #444;
+  max-width: 65rem;
+  padding: 0 0 2rem;
+  text-transform: none;
+}
+.home .content .btn {
+  position: relative;
+  display: inline-block;
+  margin: 1rem 0 0;
+}
+.home .content p.hero-role span,
+.home .content p.hero-tagline {
+  text-transform: none;
+}
+.home .socials {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+}
+@media (max-width: 450px) {
+  .home .content .btn { margin: 1rem 0 0; }
+  .home .socials { margin-top: 2.5rem; }
+}

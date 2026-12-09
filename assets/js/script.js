@@ -60,7 +60,6 @@ document.addEventListener('visibilitychange',
     function () {
         if (document.visibilityState === "visible") {
             document.title = "Portfolio | Manish Khonde";
-            $("#favicon").attr("href", "assets/images/favicon.svg");
         }
         else {
             document.title = "Come Back To Portfolio";
@@ -71,7 +70,7 @@ document.addEventListener('visibilitychange',
 
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-    strings: ["web designing", "web development"," java development" ],
+    strings: ["secure REST APIs", "Spring Boot backends", "React & Next.js apps", "AI features with Spring AI"],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,
