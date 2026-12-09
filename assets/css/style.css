@@ -1290,16 +1290,3 @@ form .button-area {
 .work .desc p {
   text-transform: none;
 }
-
-/* ===== hero photo ===== */
-.home .image img.avatar-img {
-  margin: 0 auto;
-  display: block;
-  border-radius: 50%;
-  width: 340px;
-  height: 340px;
-  max-width: 80vw;
-  max-height: 80vw;
-  object-fit: cover;
-  object-position: center top;
-}
