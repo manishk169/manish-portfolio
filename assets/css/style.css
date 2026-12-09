@@ -1343,3 +1343,57 @@ form .button-area {
   .home .content .btn { margin: 1rem 0 0; }
   .home .socials { margin-top: 2.5rem; }
 }
+
+/* ===== about (no photo) ===== */
+.about .row {
+  justify-content: center;
+}
+.about .row .content {
+  flex: 0 1 90rem;
+  text-align: center;
+}
+.about .row .content h3 {
+  font-size: 3rem;
+}
+.about .row .content .tag {
+  display: inline-block;
+  font-size: 1.6rem;
+}
+.about .row .content p {
+  font-size: 1.7rem;
+  line-height: 1.7;
+}
+.about .row .content .box-container {
+  justify-content: center;
+  margin-top: 1rem;
+}
+.about .row .content .box-container .box p {
+  margin-top: 0.8rem;
+}
+.about .resumebtn {
+  margin-top: 4rem;
+}
+
+/* ===== education (no photos) ===== */
+.education .box-container .box {
+  max-width: 90rem;
+  background: #fff;
+  border-left: 0.6rem solid #2506ad;
+}
+.education .box-container .box .content {
+  padding: 2rem 2.5rem;
+}
+.education .box-container .box .content h3 {
+  margin-left: 0;
+}
+.education .box-container .box .content p {
+  margin-left: 0;
+  font-size: 1.6rem;
+}
+.education h4 {
+  margin: 1rem 0 0;
+  font-size: 1.8rem;
+}
+.education {
+  min-height: auto;
+}
