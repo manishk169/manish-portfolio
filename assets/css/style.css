@@ -1243,3 +1243,63 @@ form .button-area {
   object-fit: cover;
   border: 2px solid var(--text-color);
 }
+
+/* ===== project card fixes ===== */
+.work .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 36rem), 1fr));
+}
+.work .box-container .box {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  background: #0b0b3b;
+}
+.work .box-container .box img {
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+.work .box-container .box .content {
+  top: calc(100% - 5.5rem);
+  overflow: hidden;
+  transition: top 0.4s ease;
+}
+.work .box-container .box:hover .content {
+  top: 0;
+  overflow-y: auto;
+}
+.work .box-container .box .content .tag {
+  height: auto;
+  min-height: 5.5rem;
+  flex-shrink: 0;
+  padding: 0 1.5rem;
+}
+.work .box-container .box .content .tag h3 {
+  font-size: 1.9rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.work .box-container .box:hover .content .tag h3 {
+  white-space: normal;
+}
+.work .desc {
+  margin: 1.5rem 2rem;
+}
+.work .desc p {
+  text-transform: none;
+}
+
+/* ===== hero photo ===== */
+.home .image img.avatar-img {
+  margin: 0 auto;
+  display: block;
+  border-radius: 50%;
+  width: 340px;
+  height: 340px;
+  max-width: 80vw;
+  max-height: 80vw;
+  object-fit: cover;
+  object-position: center top;
+}
